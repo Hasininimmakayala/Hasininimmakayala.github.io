@@ -1,7 +1,24 @@
-# Hasini Nimmakayala — Portfolio
+# Hasini Nimmakayala | Portfolio
 
-Static portfolio site. To publish on GitHub Pages:
+Hi! I'm Hasini, a Computer Science Engineering student interested in Artificial Intelligence and Software Development.
 
-1. Create a repo named `Hasininimmakayala.github.io` (or any name).
-2. Upload everything in this folder to the repo root.
-3. Settings → Pages → Deploy from branch → `main` / root.
+### Skills
+- Python
+- Java
+- AI & Machine Learning
+- Generative AI
+- Git & GitHub
+
+### Projects
+- CampusLens AI
+- Multi-Agent Travel Planner
+- AI & Python Projects
+
+### Portfolio
+🌐 [Visit My Website](https://hasininimmakayala.github.io/)
+
+### Connect With Me
+- [GitHub](https://github.com/Hasininimmakayala)
+
+*Always learning, building, and growing! 🚀*</WritingBlock}
+
